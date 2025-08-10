@@ -1,0 +1,7 @@
+pandas
+requests
+mysql-connector-python
+python-dotenv
+matplotlib
+seaborn
+openpyxl
